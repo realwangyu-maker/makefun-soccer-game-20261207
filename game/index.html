@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Strikers vs Ember Rovers — a five-a-side soccer game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1220; }
+  body { display: flex; flex-direction: column; align-items: center; font-family: system-ui, sans-serif; }
+  canvas { display: block; margin-top: 12px; background: #15803d; max-width: 100vw; max-height: calc(100vh - 48px); }
+  #status { color: #94a3b8; font-size: 14px; padding: 8px; min-height: 20px; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<p id="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
